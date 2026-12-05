@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MSME Project Report Creator (Beta 1.1) | MSME Knowledge Hub</title>
+<title>MSME Project Report Creator (Beta 1.2 Test) | MSME Knowledge Hub</title>
 <meta name="description" content="Create a draft MSME business project report with project cost, funding, five-year profit estimates and illustrative DSCR. Free browser-based testing tool.">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://msmeknowledgehub.com/msme-project-report-creator.html">
@@ -36,7 +36,7 @@ footer{padding:28px 18px;background:#103456;color:white;text-align:center;font-s
 /* Browser print/PDF: keep six-column statements inside A4 paper without sideways clipping. */
 .file-input-hidden{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none}
 @page{size:A4;margin:14mm 12mm}
-@media print{body{background:white!important;font-size:10pt}.msme-global-header,.hero,.intro,.builder,.report-actions,.guide,footer,.page-note{display:none!important}
+@media print{body.report-print-blocked .report,body.report-print-blocked .report[hidden]{display:none!important}body{background:white!important;font-size:10pt}.msme-global-header,.hero,.intro,.builder,.report-actions,.guide,footer,.page-note{display:none!important}
 main{padding:0!important;max-width:none!important}.report{display:block!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;border-radius:0}
 .report-header{flex-direction:row}.report h1{font-size:17pt}.report h2{font-size:12pt;break-after:avoid}
 .report h3{break-after:avoid}.report table{font-size:8pt;table-layout:fixed;width:100%;border-collapse:collapse}.report th,.report td{padding:4px 5px;overflow-wrap:anywhere;word-break:normal}.report th.num,.report td.num{white-space:normal!important;text-align:right}.report .cols-6 th:first-child,.report .cols-6 td:first-child{width:31%}
@@ -44,7 +44,7 @@ main{padding:0!important;max-width:none!important}.report{display:block!importan
 .report section{break-inside:auto}.report .table-scroll{overflow:visible!important}.report .page-break{break-before:auto}.report h2{break-after:avoid-page;page-break-after:avoid}}
 </style></head>
 <body><header class="msme-global-header"><div class="wrap"><a href="/" class="brand">MSME Knowledge Hub</a><nav aria-label="Main navigation" class="site-nav"><a class="site-nav-link" data-hi="होम" href="/">Home</a><details class="site-menu"><summary data-hi="ऑनलाइन ऋण आवेदन">Apply Loan Online</summary><div class="site-dropdown"><a data-hi="एमएसएमई ऋण आवेदन" href="/msme-loan-apply-online.html">MSME Loan Application</a><a data-hi="पात्रता और दस्तावेज" href="/msme-loan-eligibility-documents.html">Loan Eligibility &amp; Documents</a><a data-hi="कार्यशील पूंजी पात्रता" href="/working-capital-loan-eligibility.html">Working Capital Eligibility</a><a data-hi="सीजीटीएमएसई गाइड" href="/cgtmse-loan-scheme-guide.html">CGTMSE Guide</a><a data-hi="पीएमईजीपी योजना" href="/pmegp-loan-scheme-2026.html">PMEGP Loan Scheme</a><a data-hi="संपत्ति पर ऋण" href="/loan-against-property-for-business.html">Loan Against Property</a><a data-hi="मशीनरी ऋण गाइड" href="/msme-machinery-loan-guide.html">Machinery Loan Guide</a><a data-hi="वाणिज्यिक संपत्ति ऋण पात्रता" href="/commercial-property-loan-eligibility.html">Commercial Property Loan Eligibility</a></div></details><details class="site-menu"><summary data-hi="लेख">Articles</summary><div class="site-dropdown"><a data-hi="सभी लेख" href="/articles.html">All Articles</a><a data-hi="वाणिज्यिक संपत्ति खरीद ऋण" href="/commercial-property-purchase-loan-msme-india.html">Commercial Property Purchase Loans</a><a data-hi="एमएसएमई ऋण ब्याज दरें" href="/msme-loan-interest-rates-how-to-get-better-rate.html">MSME Loan Interest Rates</a><a data-hi="ईएमआई, PED और लचीला पुनर्भुगतान" href="/msme-loan-repayment-schedule-emi-ped-flexible.html">EMI vs PED vs Flexible Repayment</a><a data-hi="13-सप्ताह नकदी प्रवाह गाइड" href="/13-week-cash-flow-forecast-msme.html">13-Week Cash Flow Forecast Guide</a><a data-hi="कार्यशील पूंजी अंतर गाइड" href="/working-capital-gap-msme-guide.html">Working Capital Gap Guide</a><a data-hi="ऋण चुकौती क्षमता गाइड" href="/loan-repayment-capacity-msme-guide.html">Loan Repayment Capacity Guide</a><a data-hi="नकदी रूपांतरण चक्र गाइड" href="/cash-conversion-cycle-msme-guide.html">Cash Conversion Cycle Guide</a><a data-hi="ब्रेक-ईवन विश्लेषण गाइड" href="/break-even-analysis-msme-guide.html">Break-Even Analysis Guide</a></div></details><details class="site-menu"><summary data-hi="कैलकुलेटर">Calculators</summary><div class="site-dropdown"><a data-hi="सभी कैलकुलेटर" href="/calculators.html">All Calculators</a><a data-hi="ऋण ईएमआई" href="/msme-business-loan-emi-calculator.html">Loan EMI</a><a data-hi="समान मूलधन (PED)" href="/ped-calculator.html">Principal Equally Distributed (PED)</a><a data-hi="निर्धारित पुनर्भुगतान" href="/negotiated-repayment-calculator.html">Negotiated Repayment</a><a data-hi="व्यवसाय ऋण पात्रता" href="/business-loan-eligibility-calculator.html">Business Loan Eligibility</a><a data-hi="कार्यशील पूंजी" href="/msme-working-capital-calculator.html">Working Capital</a><a data-hi="ऋण सेवा कवरेज" href="/msme-dscr-calculator.html">DSCR</a><a data-hi="आहरण शक्ति" href="/msme-drawing-power-calculator.html">Drawing Power</a><a data-hi="कैश क्रेडिट ब्याज" href="/cash-credit-interest-calculator.html">Cash Credit Interest</a><a data-hi="नकदी रूपांतरण चक्र" href="/cash-conversion-cycle-calculator.html">Cash Conversion Cycle</a><a data-hi="ब्रेक-ईवन बिक्री" href="/break-even-sales-calculator.html">Break-Even Sales</a><a data-hi="13-सप्ताह नकदी प्रवाह" href="/13-week-cash-flow-calculator.html">13-Week Cash Flow Forecast</a><a data-hi="कार्यशील पूंजी अंतर" href="/working-capital-gap-calculator.html">Working Capital Gap</a><a data-hi="ऋण चुकौती क्षमता" href="/loan-repayment-capacity-calculator.html">Loan Repayment Capacity</a></div></details><details class="site-menu"><summary data-hi="टूल्स">Tools</summary><div class="site-dropdown"><a href="/tools.html">All Tools</a><a href="/msme-loan-document-checklist-generator.html">Loan Document Checklist Generator</a><a href="/msme-project-report-creator.html">Project Report Creator (Beta)</a></div></details><a class="site-nav-link" data-hi="हमारी पुस्तक" href="/msme-guide.html">Our Book</a><a class="site-nav-link" data-hi="हमारे बारे में" href="/about.html">About</a><a class="site-nav-link" data-hi="संपर्क" href="/contact.html">Contact</a><select aria-label="Website language" class="lang-select" id="site-language"><option value="en">English</option><option value="hi">हिन्दी</option></select></nav></div></header>
-<div class="hero"><div class="container"><span class="eyebrow">MSME Knowledge Hub · Business planning</span><span class="pill">Beta 1.1 · Testing version</span>
+<div class="hero"><div class="container"><span class="eyebrow">MSME Knowledge Hub · Business planning</span><span class="pill">Beta 1.2 · Branch testing</span>
 <h1>MSME Project Report Creator</h1>
 <p>Prepare a borrower-side business project report with cost of project, means of finance, five-year financial estimates and an illustrative repayment assessment.</p>
 </div></div>
@@ -88,8 +88,8 @@ main{padding:0!important;max-width:none!important}.report{display:block!importan
 <div class="summary-grid" aria-live="polite">
 <div class="mini"><span class="label">Total project cost</span><strong id="costLive">₹0.00 lakh</strong></div>
 <div class="mini"><span class="label">Total funding proposed</span><strong id="fundingLive">₹0.00 lakh</strong></div>
-<div class="mini"><span class="label">Difference (funding − cost)</span><strong id="differenceLive">₹0.00 lakh</strong></div>
-</div><p class="calc-note">The report requires the funding sources to match the project cost. Working capital margin is a project use; any cash-credit limit is reported separately.</p>
+<div class="mini"><span class="label">Funding difference (surplus / shortfall)</span><strong id="differenceLive">₹0.00 lakh</strong></div><div class="mini"><span class="label">Funds available at commencement</span><strong id="upfrontLive">₹0.00 lakh</strong></div><div class="mini"><span class="label">Startup funding gap</span><strong id="startupGapLive">₹0.00 lakh</strong></div>
+</div><p class="calc-note" id="fundingStatus" role="status" aria-live="polite">Cost and total funding must match exactly at two decimal places. Confirmed back-ended subsidies form part of total funding but not upfront funds. CC/OD remains separate.</p>
 </section>
 <section class="panel"><h2>3. Revenue, expenses and loan assumptions</h2><p class="lead">Use realistic estimates. These inputs produce five illustrative annual projections, not audited financial statements.</p>
 <div class="fields">
@@ -136,7 +136,18 @@ const ids=["businessName","promoter","location","constitution","activity","emplo
 const financial=["building","machinery","furnishings","preliminary","wcMargin","promoterCapital","termLoan","unsecured","subsidy","sales1","salesGrowth","directPct","salary1","admin1","other1","costGrowth","depreciation","taxPct","tlRate","tlYears","ccLimit","ccUse","ccRate","employment"];
 const money=n=>(n<0?"−":"")+"₹"+Math.abs(Number(n)).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2})+" lakh";
 const rupees=n=>(n<0?"−":"")+"₹"+Math.round(Math.abs(n)*100000).toLocaleString("en-IN");
-const maxAmount=100000; // ₹1,000 crore; use a professional model above this range.
+const maxAmount=100000; // ₹1,000 crore maximum amount per field
+const amountIds=["building","machinery","furnishings","preliminary","wcMargin","promoterCapital","termLoan","unsecured","subsidy","sales1","salary1","admin1","other1","depreciation","ccLimit"];
+// Money fields are represented as exact 0.01 lakh (₹1,000) integer units.
+function parseLakhUnits(value){
+ const raw=String(value??"").trim();
+ if(!/^\d+(?:\.\d{1,2})?$/.test(raw))return null;
+ const [whole,dec=""]=raw.split(".");
+ const result=Number(whole)*100+Number(dec.padEnd(2,"0"));
+ return Number.isSafeInteger(result)&&result<=maxAmount*100?result:null;
+}
+const lakhFromUnits=u=>money(u/100);
+const rupeesFromUnits=u=>(u<0?"−":"")+"₹"+Math.abs(u*1000).toLocaleString("en-IN");
 const draftTag="msmeknowledgehub-project-report-inputs",draftVersion=1;
 const num=n=>Number(n).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});
 const safe=s=>String(s==null?"":s).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
@@ -146,34 +157,52 @@ const n=id=>Number(val(id)||0);
 const stage=()=>document.querySelector('input[name="stage"]:checked').value;
 const cols=a=>"<tr>"+a.map((x,i)=>"<td"+(i?" class=\"num\"":"")+">"+x+"</td>").join("")+"</tr>";
 const rowsTable=(head,rows)=>"<div class=\"table-scroll\"><table class=\"report-table cols-"+head.length+"\"><thead><tr>"+head.map((s,i)=>"<th"+(i?" class=\"num\"":"")+">"+safe(s)+"</th>").join("")+"</tr></thead><tbody>"+rows.join("")+"</tbody></table></div>";
-let validReport=false;
-function invalidate(){validReport=false;$("printBtn").disabled=true;$("downloadBtn").disabled=true;$("report").hidden=true;$("reportActions").hidden=true;$("status").textContent="Inputs changed. Generate the report again to update calculations.";}
+let validReport=false,reportStamp="";
+function signature(){return JSON.stringify([stage(),...ids.map(id=>$(id).value)])}
+function invalidate(){validReport=false;reportStamp="";$("printBtn").disabled=true;$("downloadBtn").disabled=true;$("report").hidden=true;$("reportActions").hidden=true;$("status").textContent="Inputs changed. Generate the report again to update calculations.";}
+function currentReport(){
+ if(!validReport||reportStamp!==signature()||validate(read()).length){invalidate();$("status").className="error";$("status").textContent="Inputs changed or invalid. Generate a new validated report before printing or downloading.";return false}
+ return true;
+}
 function downloadBlob(content,name,type){
  const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");
  a.href=url;a.download=name;document.body.append(a);a.click();a.remove();
  setTimeout(()=>URL.revokeObjectURL(url),30000);
 }
 function read(){
-const o={stage:stage()};
-ids.forEach(id=>{o[id]=financial.includes(id)?n(id):val(id)});
-return o;
+ const o={stage:stage(),amountUnits:{}};
+ ids.forEach(id=>{o[id]=financial.includes(id)?n(id):val(id)});
+ amountIds.forEach(id=>{o.amountUnits[id]=parseLakhUnits(val(id))});
+ return o;
 }
 function finances(o){
-const uses=o.building+o.machinery+o.furnishings+o.preliminary+o.wcMargin;
-const sources=o.promoterCapital+o.termLoan+o.unsecured+o.subsidy;
-const laterSubsidy=o.subsidy>0&&o.subsidyTiming!=="upfront"?o.subsidy:0;
-return {uses,sources,difference:sources-uses,laterSubsidy,availableUpfront:sources-laterSubsidy};
+ const u=o.amountUnits,usesIds=["building","machinery","furnishings","preliminary","wcMargin"],sourcesIds=["promoterCapital","termLoan","unsecured","subsidy"];
+ if(!u||[...usesIds,...sourcesIds].some(k=>u[k]===null||u[k]===undefined))return {valid:false};
+ const costUnits=usesIds.reduce((a,k)=>a+u[k],0);
+ const fundingUnits=sourcesIds.reduce((a,k)=>a+u[k],0);
+ const deferredUnits=o.subsidyTiming==="upfront"?0:u.subsidy;
+ const upfrontUnits=fundingUnits-deferredUnits;
+ const differenceUnits=fundingUnits-costUnits;
+ const gapUnits=Math.max(0,costUnits-upfrontUnits);
+ return {valid:true,costUnits,fundingUnits,upfrontUnits,deferredUnits,differenceUnits,gapUnits,
+   uses:costUnits/100,sources:fundingUnits/100,difference:differenceUnits/100,
+   laterSubsidy:deferredUnits/100,availableUpfront:upfrontUnits/100,startupGap:gapUnits/100};
 }
 function live(){
-const f=finances(read());
-$("costLive").textContent=money(f.uses);
-$("fundingLive").textContent=money(f.sources);
-$("differenceLive").textContent=(f.difference>0?"+":"")+money(f.difference);
-$("differenceLive").style.color=Math.abs(f.difference)>.01?"#a44228":"#1b6b44";
+ const f=finances(read());
+ if(!f.valid){["costLive","fundingLive","differenceLive","upfrontLive","startupGapLive"].forEach(id=>$(id).textContent="Check amount");$("fundingStatus").textContent="Use nonnegative values in ₹ lakh with at most two decimal places.";return}
+ $("costLive").textContent=lakhFromUnits(f.costUnits);
+ $("fundingLive").textContent=lakhFromUnits(f.fundingUnits);
+ $("differenceLive").textContent=f.differenceUnits===0?"Balanced exactly":(f.differenceUnits<0?"Shortfall ":"Surplus ")+rupeesFromUnits(Math.abs(f.differenceUnits))+" ("+lakhFromUnits(Math.abs(f.differenceUnits))+")";
+ $("upfrontLive").textContent=lakhFromUnits(f.upfrontUnits);
+ $("startupGapLive").textContent=lakhFromUnits(f.gapUnits)+" ("+rupeesFromUnits(f.gapUnits)+")";
+ $("differenceLive").style.color=f.differenceUnits===0?"#1b6b44":"#a44228";
+ $("fundingStatus").textContent=f.differenceUnits===0?(f.gapUnits>0?"Total cost and funding balance exactly; startup funding gap: "+rupeesFromUnits(f.gapUnits)+".":"Total cost and funding balance exactly; no startup gap from entered sources."):(f.differenceUnits<0?"Funding shortfall: ":"Funding surplus: ")+rupeesFromUnits(Math.abs(f.differenceUnits))+". Correct before generating.";
 }
 function amortisation(loan,rate,years){
 const months=Math.max(1,Math.round(years*12)),r=rate/1200;
-const emi=r===0?loan/months:(loan*r)/(1-Math.pow(1+r,-months));
+const denominator=-Math.expm1(-months*Math.log1p(r));
+const emi=r===0?loan/months:loan*r/denominator;
 const list=[];let remain=loan;
 for(let y=0;y<5;y++){
 let principal=0,interest=0,opening=remain;
@@ -214,6 +243,8 @@ return {amort:a,projection,breakEven,aggregateDscr:aggregate.b>0?aggregate.a/agg
 }
 function validate(o){
 const problems=[];
+financial.forEach(id=>{if(val(id)==="")problems.push("Enter "+id+" (use 0 if not applicable).")});
+amountIds.forEach(id=>{if(o.amountUnits[id]===null)problems.push(id+": enter a nonnegative amount in ₹ lakh with no more than two decimals (up to ₹1,000 crore).")});
 if(!o.businessName||!o.location||!o.projectDescription)problems.push("Enter the business name, location and project summary.");
 if(!Number.isInteger(o.employment)||o.employment<0)problems.push("Enter a valid whole number for direct employment.");
 financial.forEach(id=>{if(!Number.isFinite(o[id]))problems.push("Enter a valid number for "+id+".")});
@@ -227,12 +258,15 @@ pct.forEach(k=>{if(o[k]<0||o[k]>(k==="taxPct"?50:k==="ccUse"||k==="directPct"?10
 if(o.salesGrowth< -50||o.salesGrowth>100||o.costGrowth<0||o.costGrowth>100)problems.push("Check sales growth and overhead growth percentages.");
 if(!Number.isInteger(o.tlYears)||o.tlYears<1||o.tlYears>15)problems.push("Term loan repayment tenure should be 1–15 whole years.");
 if(o.sales1<=0)problems.push("Enter positive Year 1 sales.");
-const f=finances(o);if(f.uses<=0)problems.push("Enter a positive project cost.");
-if(Math.abs(f.difference)>.01)problems.push("Funding must equal project cost. Current difference: "+money(f.difference)+".");
+const f=finances(o);
+if(f.valid){
+ if(f.costUnits<=0)problems.push("Enter a positive project cost.");
+ if(f.differenceUnits!==0)problems.push((f.differenceUnits<0?"Funding shortfall: ":"Funding surplus: ")+rupeesFromUnits(Math.abs(f.differenceUnits))+" ("+lakhFromUnits(Math.abs(f.differenceUnits))+"). Cost and funding must match exactly.");
+}
 return problems;
 }
 function generate(){
-const o=read(),errors=validate(o);
+invalidate();live();const o=read(),errors=validate(o);
 if(errors.length){$("status").className="error";$("status").textContent=errors.join(" ");return;}
 const f=finances(o),m=model(o),p=m.projection;
 const today=new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",dateStyle:"medium",timeStyle:"short"}).format(new Date())+" IST";
@@ -292,7 +326,7 @@ const report='<div class="report-header"><div><div class="brandname">MSME KNOWLE
 $("report").innerHTML=report;
 $("report").hidden=false;$("reportActions").hidden=false;
 $("status").className="success";$("status").textContent="Report generated. Review it below; you can print or save a standalone HTML copy.";
-validReport=true;$("printBtn").disabled=false;$("downloadBtn").disabled=false;
+validReport=true;reportStamp=signature();$("printBtn").disabled=false;$("downloadBtn").disabled=false;
 $("report").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function sample(){
@@ -337,9 +371,10 @@ $("projectForm").addEventListener("change",()=>{live();invalidate()});
 $("generate").addEventListener("click",generate);
 $("loadSample").addEventListener("click",sample);
 $("clearForm").addEventListener("click",()=>{if(!confirm("Clear the current project details?"))return;$("projectForm").reset();["businessName","promoter","location","projectDescription","promoterExperience","market","operations","risk","unsecuredTerms"].forEach(id=>$(id).value="");live();invalidate();$("status").textContent="Form cleared."});
-$("printBtn").addEventListener("click",()=>{if(validReport)window.print()});
+$("printBtn").addEventListener("click",()=>{if(currentReport())window.print()});
+window.addEventListener("beforeprint",()=>{if(!currentReport())document.body.classList.add("report-print-blocked");else document.body.classList.remove("report-print-blocked")});
 $("downloadBtn").addEventListener("click",()=>{
-if(!validReport)return;
+if(!currentReport())return;
 const css=$("report-css").textContent;
 const html='<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MSME Project Report</title><style>'+css+'</style></head><body><main class="container">'+$("report").outerHTML+'</main></body></html>';
 downloadBlob(html,"MSME-Project-Report-"+(val("businessName").replace(/[^a-z0-9]+/gi,"-").slice(0,45)||"Draft")+".html","text/html;charset=utf-8");
