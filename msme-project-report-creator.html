@@ -308,7 +308,7 @@ const assumptionTable=rowsTable(["Projection assumption","Value"],assumptionRows
 const debtServiceSummary=o.termLoan>0?(m.aggregateDscr===null?"N/A":num(m.aggregateDscr)+"x over the first five projected years (or remaining repayment years if shorter)"):"Not applicable: no term loan proposed.";
 const breakEven=m.breakEven===null?"Not meaningful because direct costs are 100% or more of sales.":money(m.breakEven);
 const caveats=[];
-if(o.promoterCapital<o.wcMargin-0.01)caveats.push("Promoter contribution is less than the stated working capital margin. Verify where the working capital margin will come from; CC/OD drawings must not be represented as equity.");
+if(o.amountUnits.promoterCapital<o.amountUnits.wcMargin)caveats.push("Promoter contribution is less than the stated working capital margin. Verify the separate source of the margin; CC/OD drawings are not equity.");
 const negativeEBITDA=p.filter(x=>x.ebitda< -0.0001).map(x=>"Year "+x.year);
 if(negativeEBITDA.length)caveats.push("Negative EBITDA is projected in "+negativeEBITDA.join(", ")+". Examine sales, contribution and operating costs.");
 const lossYears=p.filter(x=>x.pat< -0.0001).map(x=>"Year "+x.year);
@@ -338,7 +338,7 @@ const unsecuredWarning=o.unsecured>0?'<p class="repayment-warning"><strong>Unmod
 const longTermNote=unpaidYears.length?'<p class="repayment-warning"><strong>Beyond five years:</strong> Outstanding term-loan balance after Year 5 is '+money(p[4].loan.closing)+'. Repayments in '+safe(unpaidYears.join(", "))+' remain unmodelled by the financial projections.</p>':'';
 
 
-const report='<div class="report-header"><div><div class="brandname">MSME KNOWLEDGE HUB</div><div class="muted">www.msmeknowledgehub.com</div></div><div><strong>PROJECT REPORT</strong><div class="muted">Borrower draft · Beta testing</div></div></div>'+
+const report='<div class="report-header"><div><div class="brandname">MSME KNOWLEDGE HUB</div><div class="muted">www.msmeknowledgehub.com</div></div><div><strong>PROJECT REPORT</strong><div class="muted">Borrower draft · Beta 1.2 test branch</div></div></div>'+
 '<h1>Illustrative MSME Business Project Report</h1><p><strong>Business:</strong> '+safe(o.businessName)+' &nbsp; | &nbsp; <strong>Location:</strong> '+safe(o.location)+'</p><p class="muted">Generated: '+safe(today)+' · Amounts in ₹ lakh unless otherwise stated</p>'+riskSummary+
 '<section><h2>1. Project overview</h2><p>'+para(o.projectDescription)+'</p>'+profile+'</section>'+
 '<section><h2>2. Promoter and business experience</h2><p>'+para(o.promoterExperience)+'</p></section>'+
